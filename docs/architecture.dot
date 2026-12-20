@@ -1,0 +1,21 @@
+digraph engine {
+  graph [rankdir=TB,bgcolor="white",pad="0.28",nodesep="0.35",ranksep="0.48",fontname="DejaVu Sans",label="Multimodal document intelligence | architecture",labelloc=t,fontsize=20];
+  node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#35556A",fillcolor="#EAF2F4",margin="0.18,0.12"];
+  edge [color="#587387",fontname="DejaVu Sans",fontsize=9,arrowsize=.7];
+  client [label="Browser / API client",fillcolor="#D9ECEE"];
+  api [label="FastAPI REST interface\nValidation • limits • error handling"];
+  ingest [label="PDF ingestion\nSHA-256 cache • bounded page rendering"];
+  query [label="Question routing\nLocal / vision / auto"];
+  text [label="Native text + coordinates\nTable detection + header mapping"];
+  raster [label="Rendered page images\nOCR + chart labels + arrow geometry"];
+  store [label="Persistent evidence store\nPage IDs • bounding boxes • table cells • rasters",fillcolor="#E8EAF5"];
+  local [label="Local structured QA\nExact lookup • arithmetic • simple visual geometry"];
+  retrieve [label="BM25 hybrid evidence selection\nRank pages + adjacent context"];
+  vlm [label="Optional vision-language provider\nPage pixels + retrieved evidence"];
+  verify [label="Answer contract / validation\nCitation IDs • quotes • region bounds • abstention",fillcolor="#D9ECEE"];
+  metrics [label="Structured telemetry\nLatency • failures • estimated token cost",fillcolor="#F2EBDD"];
+  result [label="JSON answer + pages + evidence status\nBrowser source viewer",fillcolor="#D9ECEE"];
+  client->api; api->ingest [label="upload"]; api->query [label="question"];
+  ingest->text; ingest->raster; text->store;raster->store; query->local;query->retrieve;store->local;store->retrieve;retrieve->vlm;local->verify;vlm->verify;verify->result;api->metrics [style=dashed];verify->metrics [style=dashed];
+  {rank=same; ingest;query} {rank=same;text;raster} {rank=same;local;retrieve} {rank=same;metrics;result}
+}

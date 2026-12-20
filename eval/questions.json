@@ -1,0 +1,264 @@
+[
+  {
+    "id": "T01",
+    "category": "multi-column text",
+    "question": "What is the reporting year?",
+    "expected_answer": "2025",
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "T02",
+    "category": "multi-column text",
+    "question": "What is the headquarters?",
+    "expected_answer": "Pune",
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "T03",
+    "category": "multi-column text",
+    "question": "Who is the project owner?",
+    "expected_answer": "Asha Mehta",
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "T04",
+    "category": "multi-column text",
+    "question": "What is the audit status?",
+    "expected_answer": "Complete",
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "T05",
+    "category": "multi-column text",
+    "question": "What is the target margin?",
+    "expected_answer": "15%",
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "T06",
+    "category": "table lookup",
+    "question": "What is the revenue for Q2?",
+    "expected_answer": "18 INR lakhs",
+    "expected_pages": [
+      2
+    ]
+  },
+  {
+    "id": "T07",
+    "category": "table lookup",
+    "question": "What is the expense for Q4?",
+    "expected_answer": "15 INR lakhs",
+    "expected_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T08",
+    "category": "cross-page maximum",
+    "question": "Which quarter has the highest revenue?",
+    "expected_answer": "Q4: 24 INR lakhs",
+    "expected_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T09",
+    "category": "cross-page minimum",
+    "question": "Which quarter has the lowest expense?",
+    "expected_answer": "Q1: 8 INR lakhs",
+    "expected_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T10",
+    "category": "cross-page sum",
+    "question": "What is the total revenue?",
+    "expected_answer": "74 INR lakhs",
+    "expected_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T11",
+    "category": "cross-page difference",
+    "question": "What is the difference between Q4 and Q1 revenue?",
+    "expected_answer": "12 INR lakhs",
+    "expected_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T12",
+    "category": "cross-page mean",
+    "question": "What is the average expense?",
+    "expected_answer": "11.75 INR lakhs",
+    "expected_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T13",
+    "category": "chart read",
+    "question": "What is East value in the chart?",
+    "expected_answer": "60",
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "T14",
+    "category": "chart comparison",
+    "question": "Which region has the highest value in the chart?",
+    "expected_answer": "South: 120",
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "T15",
+    "category": "chart comparison",
+    "question": "Which region has the lowest value in the chart?",
+    "expected_answer": "East: 60",
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "T16",
+    "category": "chart calculation",
+    "question": "What is the difference in North and South in the chart?",
+    "expected_answer": "40",
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "T17",
+    "category": "chart calculation",
+    "question": "What is the total value in the chart?",
+    "expected_answer": "360",
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "T18",
+    "category": "diagram topology",
+    "question": "Which stage directly follows Capture in the system diagram?",
+    "expected_answer": "Validate",
+    "expected_pages": [
+      5
+    ]
+  },
+  {
+    "id": "T19",
+    "category": "diagram topology",
+    "question": "Which stage is the final destination in the system diagram?",
+    "expected_answer": "Archive",
+    "expected_pages": [
+      5
+    ]
+  },
+  {
+    "id": "T20",
+    "category": "scanned text",
+    "question": "What is the inspection date?",
+    "expected_answer": "16 June 2025",
+    "expected_pages": [
+      6
+    ]
+  },
+  {
+    "id": "T21",
+    "category": "scanned text",
+    "question": "Who is the inspector?",
+    "expected_answer": "Ravi Shah",
+    "expected_pages": [
+      6
+    ]
+  },
+  {
+    "id": "T22",
+    "category": "scanned arithmetic",
+    "question": "What is the combined primary capacity and backup capacity?",
+    "expected_answer": "200",
+    "expected_pages": [
+      6
+    ]
+  },
+  {
+    "id": "T23",
+    "category": "cross-page text",
+    "question": "What is the project owner and inspector?",
+    "expected_answer": "Project owner: Asha Mehta; Inspector: Ravi Shah",
+    "expected_pages": [
+      1,
+      6
+    ]
+  },
+  {
+    "id": "T24",
+    "category": "missing evidence",
+    "question": "What is the CEO's email address?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": "T25",
+    "category": "ambiguous question",
+    "question": "What is the difference in revenue?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": "T26",
+    "category": "missing evidence",
+    "question": "What is the projected revenue next year?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": "T27",
+    "category": "scanned text",
+    "question": "What is the equipment status?",
+    "expected_answer": "Operational",
+    "expected_pages": [
+      6
+    ]
+  },
+  {
+    "id": "T28",
+    "category": "merged headers",
+    "question": "What is the Output Actual for Line B?",
+    "expected_answer": "67",
+    "expected_pages": [
+      3
+    ]
+  },
+  {
+    "id": "T29",
+    "category": "merged headers",
+    "question": "Which line has the highest Output Planned?",
+    "expected_answer": "Line B: 65",
+    "expected_pages": [
+      3
+    ]
+  }
+]

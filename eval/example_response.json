@@ -1,0 +1,131 @@
+{
+  "answer": "Q4: 24 INR lakhs",
+  "source_pages": [
+    2,
+    3
+  ],
+  "evidence": [
+    {
+      "id": "p2-e17",
+      "page": 2,
+      "kind": "table_row",
+      "text": "Quarter: Q1 | Revenue: 12 | Expense: 8",
+      "bbox": [
+        0.08063,
+        0.21367,
+        0.78619,
+        0.25881
+      ],
+      "cells": [
+        {
+          "header": "Quarter",
+          "value": "Q1"
+        },
+        {
+          "header": "Revenue",
+          "value": "12"
+        },
+        {
+          "header": "Expense",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "id": "p2-e18",
+      "page": 2,
+      "kind": "table_row",
+      "text": "Quarter: Q2 | Revenue: 18 | Expense: 11",
+      "bbox": [
+        0.08063,
+        0.25881,
+        0.78619,
+        0.30395
+      ],
+      "cells": [
+        {
+          "header": "Quarter",
+          "value": "Q2"
+        },
+        {
+          "header": "Revenue",
+          "value": "18"
+        },
+        {
+          "header": "Expense",
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "id": "p3-e30",
+      "page": 3,
+      "kind": "table_row",
+      "text": "Quarter: Q3 | Revenue: 20 | Expense: 13",
+      "bbox": [
+        0.08063,
+        0.21367,
+        0.78619,
+        0.25881
+      ],
+      "cells": [
+        {
+          "header": "Quarter",
+          "value": "Q3"
+        },
+        {
+          "header": "Revenue",
+          "value": "20"
+        },
+        {
+          "header": "Expense",
+          "value": "13"
+        }
+      ]
+    },
+    {
+      "id": "p3-e31",
+      "page": 3,
+      "kind": "table_row",
+      "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+      "bbox": [
+        0.08063,
+        0.25881,
+        0.78619,
+        0.30395
+      ],
+      "cells": [
+        {
+          "header": "Quarter",
+          "value": "Q4"
+        },
+        {
+          "header": "Revenue",
+          "value": "24"
+        },
+        {
+          "header": "Expense",
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "id": "p2-e12",
+      "page": 2,
+      "kind": "text",
+      "text": "Financial table (values in INR lakhs).",
+      "bbox": [
+        0.08063,
+        0.09976,
+        0.40775,
+        0.11935
+      ]
+    }
+  ],
+  "evidence_status": "sufficient",
+  "reason": "max over Revenue: Q1=12, Q2=18, Q3=20, Q4=24",
+  "mode": "local",
+  "estimated_cost_usd": 0.0,
+  "latency_ms": 0.21,
+  "processing_error": null
+}
