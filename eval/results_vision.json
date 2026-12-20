@@ -1,0 +1,1733 @@
+{
+  "summary": {
+    "mode": "vision",
+    "total": 29,
+    "passed": 16,
+    "failed": 13,
+    "accuracy_percent": 55.17,
+    "median_qa_ms": 3714.44,
+    "mean_qa_ms": 4251.89,
+    "max_qa_ms": 14447.92,
+    "ingestion_ms": 3296.26,
+    "evidence_count": 73,
+    "ingestion_warnings": [],
+    "total_estimated_cost_usd": 0.0,
+    "categories": {
+      "multi-column text": {
+        "pass": 5,
+        "total": 5
+      },
+      "table lookup": {
+        "pass": 1,
+        "total": 2
+      },
+      "cross-page maximum": {
+        "pass": 0,
+        "total": 1
+      },
+      "cross-page minimum": {
+        "pass": 0,
+        "total": 1
+      },
+      "cross-page sum": {
+        "pass": 0,
+        "total": 1
+      },
+      "cross-page difference": {
+        "pass": 1,
+        "total": 1
+      },
+      "cross-page mean": {
+        "pass": 1,
+        "total": 1
+      },
+      "chart read": {
+        "pass": 1,
+        "total": 1
+      },
+      "chart comparison": {
+        "pass": 0,
+        "total": 2
+      },
+      "chart calculation": {
+        "pass": 0,
+        "total": 2
+      },
+      "diagram topology": {
+        "pass": 1,
+        "total": 2
+      },
+      "scanned text": {
+        "pass": 2,
+        "total": 3
+      },
+      "scanned arithmetic": {
+        "pass": 1,
+        "total": 1
+      },
+      "cross-page text": {
+        "pass": 0,
+        "total": 1
+      },
+      "missing evidence": {
+        "pass": 2,
+        "total": 2
+      },
+      "ambiguous question": {
+        "pass": 0,
+        "total": 1
+      },
+      "merged headers": {
+        "pass": 1,
+        "total": 2
+      }
+    },
+    "scoring": "Strict normalized exact answer, exact expected page set, valid evidence references/bounding boxes, correct evidence status, no processing error. Visual semantics not independently machine verified."
+  },
+  "results": [
+    {
+      "id": "T01",
+      "category": "multi-column text",
+      "question": "What is the reporting year?",
+      "expected_answer": "2025",
+      "expected_pages": [
+        1
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "2025",
+      "actual_pages": [
+        1
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p1-e2",
+          "page": 1,
+          "kind": "text",
+          "text": "Reporting year: 2025",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.26888,
+            0.11935
+          ],
+          "description": "Reporting year: 2025"
+        }
+      ],
+      "reason": "The reporting year is explicitly stated as 2025 on page 1.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3948.74,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T02",
+      "category": "multi-column text",
+      "question": "What is the headquarters?",
+      "expected_answer": "Pune",
+      "expected_pages": [
+        1
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Pune",
+      "actual_pages": [
+        1
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p1-e4",
+          "page": 1,
+          "kind": "text",
+          "text": "Headquarters: Pune",
+          "bbox": [
+            0.08063,
+            0.12827,
+            0.26104,
+            0.14786
+          ],
+          "description": "Headquarters: Pune"
+        }
+      ],
+      "reason": "The headquarters is explicitly stated as Pune on page 1.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3730.89,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T03",
+      "category": "multi-column text",
+      "question": "Who is the project owner?",
+      "expected_answer": "Asha Mehta",
+      "expected_pages": [
+        1
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Asha Mehta",
+      "actual_pages": [
+        1
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p1-e6",
+          "page": 1,
+          "kind": "text",
+          "text": "Project owner: Asha Mehta",
+          "bbox": [
+            0.08063,
+            0.15678,
+            0.32264,
+            0.17636
+          ],
+          "description": "Project owner: Asha Mehta"
+        }
+      ],
+      "reason": "Page 1 explicitly states 'Project owner: Asha Mehta'.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3624.52,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T04",
+      "category": "multi-column text",
+      "question": "What is the audit status?",
+      "expected_answer": "Complete",
+      "expected_pages": [
+        1
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Complete",
+      "actual_pages": [
+        1
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p1-e3",
+          "page": 1,
+          "kind": "text",
+          "text": "Audit status: Complete",
+          "bbox": [
+            0.52917,
+            0.09976,
+            0.73196,
+            0.11935
+          ],
+          "description": "Audit status: Complete"
+        }
+      ],
+      "reason": "The audit status is listed as Complete on page 1.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3308.54,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T05",
+      "category": "multi-column text",
+      "question": "What is the target margin?",
+      "expected_answer": "15%",
+      "expected_pages": [
+        1
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "15%",
+      "actual_pages": [
+        1
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p1-e9",
+          "page": 1,
+          "kind": "text",
+          "text": "Target margin: 15%",
+          "bbox": [
+            0.52917,
+            0.18529,
+            0.70618,
+            0.20487
+          ],
+          "description": "Target margin: 15%"
+        }
+      ],
+      "reason": "Found target margin listed on page 1.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 14447.92,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T06",
+      "category": "table lookup",
+      "question": "What is the revenue for Q2?",
+      "expected_answer": "18 INR lakhs",
+      "expected_pages": [
+        2
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "INR 18 lakhs",
+      "actual_pages": [
+        2
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p2-e18",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q2 | Revenue: 18 | Expense: 11",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q2"
+            },
+            {
+              "header": "Revenue",
+              "value": "18"
+            },
+            {
+              "header": "Expense",
+              "value": "11"
+            }
+          ],
+          "description": "Quarter: Q2 | Revenue: 18 | Expense: 11"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        }
+      ],
+      "reason": "From the financial table on page 2, the revenue for Q2 is 18 INR lakhs.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 4447.21,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T07",
+      "category": "table lookup",
+      "question": "What is the expense for Q4?",
+      "expected_answer": "15 INR lakhs",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "15 INR lakhs",
+      "actual_pages": [
+        2,
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p3-e31",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q4"
+            },
+            {
+              "header": "Revenue",
+              "value": "24"
+            },
+            {
+              "header": "Expense",
+              "value": "15"
+            }
+          ],
+          "description": "Quarter: Q4 | Revenue: 24 | Expense: 15"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        }
+      ],
+      "reason": "According to the financial table on page 3, the expense for Q4 is 15 INR lakhs.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 4460.61,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T08",
+      "category": "cross-page maximum",
+      "question": "Which quarter has the highest revenue?",
+      "expected_answer": "Q4: 24 INR lakhs",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Q4 has the highest revenue with 24 INR lakhs.",
+      "actual_pages": [
+        2,
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p3-e31",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q4"
+            },
+            {
+              "header": "Revenue",
+              "value": "24"
+            },
+            {
+              "header": "Expense",
+              "value": "15"
+            }
+          ],
+          "description": "Quarter: Q4 | Revenue: 24 | Expense: 15"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        }
+      ],
+      "reason": "Comparing revenues across quarters from the financial tables: Q1 = 12, Q2 = 18, Q3 = 20, and Q4 = 24 INR lakhs. Therefore, Q4 has the highest revenue.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 5909.18,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T09",
+      "category": "cross-page minimum",
+      "question": "Which quarter has the lowest expense?",
+      "expected_answer": "Q1: 8 INR lakhs",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Q1 has the lowest expense with 8 INR lakhs.",
+      "actual_pages": [
+        2
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p2-e17",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q1 | Revenue: 12 | Expense: 8",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q1"
+            },
+            {
+              "header": "Revenue",
+              "value": "12"
+            },
+            {
+              "header": "Expense",
+              "value": "8"
+            }
+          ],
+          "description": "Quarter: Q1 | Revenue: 12 | Expense: 8"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        }
+      ],
+      "reason": "Comparing expenses across quarters from the financial table: Q1 is 8 INR lakhs, Q2 is 11 INR lakhs, Q3 is 13 INR lakhs, and Q4 is 15 INR lakhs. Q1 has the lowest expense.",
+      "answer_ok": false,
+      "page_ok": false,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 4372.58,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T10",
+      "category": "cross-page sum",
+      "question": "What is the total revenue?",
+      "expected_answer": "74 INR lakhs",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "54 INR lakhs (Q1 Revenue: 12 + Q2 Revenue: 18 + Q3 Revenue: 20 + Q4 Revenue: 24 = 74? Wait: 12 + 18 = 30; 30 + 20 = 50; 50 + 24 = 74 INR lakhs)",
+      "actual_pages": [
+        2,
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p2-e17",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q1 | Revenue: 12 | Expense: 8",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q1"
+            },
+            {
+              "header": "Revenue",
+              "value": "12"
+            },
+            {
+              "header": "Expense",
+              "value": "8"
+            }
+          ],
+          "description": "Quarter: Q1 | Revenue: 12 | Expense: 8"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        },
+        {
+          "id": "p2-e18",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q2 | Revenue: 18 | Expense: 11",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q2"
+            },
+            {
+              "header": "Revenue",
+              "value": "18"
+            },
+            {
+              "header": "Expense",
+              "value": "11"
+            }
+          ],
+          "description": "Quarter: Q2 | Revenue: 18 | Expense: 11"
+        },
+        {
+          "id": "p3-e30",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q3 | Revenue: 20 | Expense: 13",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q3"
+            },
+            {
+              "header": "Revenue",
+              "value": "20"
+            },
+            {
+              "header": "Expense",
+              "value": "13"
+            }
+          ],
+          "description": "Quarter: Q3 | Revenue: 20 | Expense: 13"
+        },
+        {
+          "id": "p3-e31",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q4"
+            },
+            {
+              "header": "Revenue",
+              "value": "24"
+            },
+            {
+              "header": "Expense",
+              "value": "15"
+            }
+          ],
+          "description": "Quarter: Q4 | Revenue: 24 | Expense: 15"
+        }
+      ],
+      "reason": "Total revenue is the sum of Q1, Q2, Q3, and Q4 revenues (12 + 18 + 20 + 24 = 74 INR lakhs).",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 5191.75,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T11",
+      "category": "cross-page difference",
+      "question": "What is the difference between Q4 and Q1 revenue?",
+      "expected_answer": "12 INR lakhs",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "12 INR lakhs",
+      "actual_pages": [
+        2,
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p2-e17",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q1 | Revenue: 12 | Expense: 8",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q1"
+            },
+            {
+              "header": "Revenue",
+              "value": "12"
+            },
+            {
+              "header": "Expense",
+              "value": "8"
+            }
+          ],
+          "description": "Quarter: Q1 | Revenue: 12 | Expense: 8"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        },
+        {
+          "id": "p3-e31",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q4"
+            },
+            {
+              "header": "Revenue",
+              "value": "24"
+            },
+            {
+              "header": "Expense",
+              "value": "15"
+            }
+          ],
+          "description": "Quarter: Q4 | Revenue: 24 | Expense: 15"
+        }
+      ],
+      "reason": "Difference = Q4 Revenue (24 INR lakhs) - Q1 Revenue (12 INR lakhs) = 12 INR lakhs.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 4221.75,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T12",
+      "category": "cross-page mean",
+      "question": "What is the average expense?",
+      "expected_answer": "11.75 INR lakhs",
+      "expected_pages": [
+        2,
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "11.75 INR lakhs",
+      "actual_pages": [
+        2,
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p2-e17",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q1 | Revenue: 12 | Expense: 8",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q1"
+            },
+            {
+              "header": "Revenue",
+              "value": "12"
+            },
+            {
+              "header": "Expense",
+              "value": "8"
+            }
+          ],
+          "description": "Quarter: Q1 | Revenue: 12 | Expense: 8"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        },
+        {
+          "id": "p2-e18",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q2 | Revenue: 18 | Expense: 11",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q2"
+            },
+            {
+              "header": "Revenue",
+              "value": "18"
+            },
+            {
+              "header": "Expense",
+              "value": "11"
+            }
+          ],
+          "description": "Quarter: Q2 | Revenue: 18 | Expense: 11"
+        },
+        {
+          "id": "p3-e30",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q3 | Revenue: 20 | Expense: 13",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q3"
+            },
+            {
+              "header": "Revenue",
+              "value": "20"
+            },
+            {
+              "header": "Expense",
+              "value": "13"
+            }
+          ],
+          "description": "Quarter: Q3 | Revenue: 20 | Expense: 13"
+        },
+        {
+          "id": "p3-e31",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q4"
+            },
+            {
+              "header": "Revenue",
+              "value": "24"
+            },
+            {
+              "header": "Expense",
+              "value": "15"
+            }
+          ],
+          "description": "Quarter: Q4 | Revenue: 24 | Expense: 15"
+        }
+      ],
+      "reason": "The expenses for the four quarters are Q1: 8, Q2: 11, Q3: 13, and Q4: 15 (in INR lakhs). Sum = 8 + 11 + 13 + 15 = 47. Average = 47 / 4 = 11.75 INR lakhs.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 4365.97,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T13",
+      "category": "chart read",
+      "question": "What is East value in the chart?",
+      "expected_answer": "60",
+      "expected_pages": [
+        4
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "60",
+      "actual_pages": [
+        4
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p4-e52",
+          "page": 4,
+          "kind": "ocr_row",
+          "text": "East: 60",
+          "bbox": [
+            0.09427,
+            0.38167,
+            0.54124,
+            0.39833
+          ],
+          "description": "East: 60"
+        }
+      ],
+      "reason": "The Regional shipments raster chart on page 4 shows East value as 60.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3271.86,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T14",
+      "category": "chart comparison",
+      "question": "Which region has the highest value in the chart?",
+      "expected_answer": "South: 120",
+      "expected_pages": [
+        4
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "South",
+      "actual_pages": [
+        4
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p4-e42",
+          "page": 4,
+          "kind": "ocr",
+          "text": "South",
+          "bbox": [
+            0.09269,
+            0.31167,
+            0.17675,
+            0.32833
+          ],
+          "description": "South"
+        },
+        {
+          "id": "p4-e43",
+          "page": 4,
+          "kind": "ocr",
+          "text": "120",
+          "bbox": [
+            0.74627,
+            0.31167,
+            0.7989,
+            0.32833
+          ],
+          "description": "120"
+        }
+      ],
+      "reason": "On page 4, the Regional shipments chart shows the values for each region: North is 80, South is 120, East is 60, and West is 100. South has the highest value of 120.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 3598.01,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T15",
+      "category": "chart comparison",
+      "question": "Which region has the lowest value in the chart?",
+      "expected_answer": "East: 60",
+      "expected_pages": [
+        4
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "East has the lowest value in the chart with 60 units.",
+      "actual_pages": [
+        4
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p4-e44",
+          "page": 4,
+          "kind": "ocr",
+          "text": "East",
+          "bbox": [
+            0.09427,
+            0.38222,
+            0.15632,
+            0.39833
+          ],
+          "description": "East"
+        },
+        {
+          "id": "p4-e45",
+          "page": 4,
+          "kind": "ocr",
+          "text": "60",
+          "bbox": [
+            0.50668,
+            0.38167,
+            0.54124,
+            0.39833
+          ],
+          "description": "60"
+        }
+      ],
+      "reason": "From the Regional shipments chart on page 4, the values are: North: 80, South: 120, East: 60, West: 100. East has the lowest value (60).",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 3648.33,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T16",
+      "category": "chart calculation",
+      "question": "What is the difference in North and South in the chart?",
+      "expected_answer": "40",
+      "expected_pages": [
+        4
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Based on the Regional shipments chart on page 4, North shipments are 80 units and South shipments are 120 units. The difference between South and North is 40 units (Calculation: 120 units - 80 units = 40 units).",
+      "actual_pages": [
+        4
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p4-e50",
+          "page": 4,
+          "kind": "ocr_row",
+          "text": "North: 80",
+          "bbox": [
+            0.09427,
+            0.24111,
+            0.62058,
+            0.25778
+          ],
+          "description": "North: 80"
+        },
+        {
+          "id": "p4-e51",
+          "page": 4,
+          "kind": "ocr_row",
+          "text": "South: 120",
+          "bbox": [
+            0.09269,
+            0.31167,
+            0.7989,
+            0.32833
+          ],
+          "description": "South: 120"
+        }
+      ],
+      "reason": "Calculated the difference between South (120) and North (80) shipments from the chart on page 4.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 3725.06,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T17",
+      "category": "chart calculation",
+      "question": "What is the total value in the chart?",
+      "expected_answer": "360",
+      "expected_pages": [
+        4
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "The document does not provide enough reliable evidence to answer this question.",
+      "actual_pages": [],
+      "actual_status": "insufficient",
+      "evidence": [],
+      "reason": "The question asks for 'the chart' without specifying which one among multiple charts/tables in the document.",
+      "answer_ok": false,
+      "page_ok": false,
+      "evidence_ok": false,
+      "pass": false,
+      "latency_ms": 3477.12,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T18",
+      "category": "diagram topology",
+      "question": "Which stage directly follows Capture in the system diagram?",
+      "expected_answer": "Validate",
+      "expected_pages": [
+        5
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "The document does not provide enough reliable evidence to answer this question.",
+      "actual_pages": [],
+      "actual_status": "insufficient",
+      "evidence": [],
+      "reason": "Model citation quote does not match source evidence.",
+      "answer_ok": false,
+      "page_ok": false,
+      "evidence_ok": false,
+      "pass": false,
+      "latency_ms": 3714.44,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T19",
+      "category": "diagram topology",
+      "question": "Which stage is the final destination in the system diagram?",
+      "expected_answer": "Archive",
+      "expected_pages": [
+        5
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Archive",
+      "actual_pages": [
+        5
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p5-e64",
+          "page": 5,
+          "kind": "diagram_flow",
+          "text": "Directed flow: Capture -> Validate -> Archive",
+          "bbox": [
+            0.0588,
+            0.20061,
+            0.94074,
+            0.41204
+          ],
+          "description": "Directed flow: Capture -> Validate -> Archive"
+        }
+      ],
+      "reason": "The system diagram on page 5 shows the flow as Capture -> Validate -> Archive, making Archive the final destination stage.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3771.39,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T20",
+      "category": "scanned text",
+      "question": "What is the inspection date?",
+      "expected_answer": "16 June 2025",
+      "expected_pages": [
+        6
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "16 June 2025",
+      "actual_pages": [
+        6
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p6-e68",
+          "page": 6,
+          "kind": "ocr",
+          "text": "Inspection date: 16 June 2025",
+          "bbox": [
+            0.08641,
+            0.15722,
+            0.61901,
+            0.18222
+          ],
+          "description": "Inspection date: 16 June 2025"
+        }
+      ],
+      "reason": "The inspection date is explicitly stated as 16 June 2025 on page 6 under the Maintenance register.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3344.77,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T21",
+      "category": "scanned text",
+      "question": "Who is the inspector?",
+      "expected_answer": "Ravi Shah",
+      "expected_pages": [
+        6
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "The inspector is Ravi Shah.",
+      "actual_pages": [
+        6
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p6-e69",
+          "page": 6,
+          "kind": "ocr",
+          "text": "Inspector: Ravi Shah",
+          "bbox": [
+            0.08641,
+            0.22222,
+            0.44933,
+            0.24722
+          ],
+          "description": "Inspector: Ravi Shah"
+        }
+      ],
+      "reason": "Page 6 explicitly lists the inspector as Ravi Shah.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 3517.55,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T22",
+      "category": "scanned arithmetic",
+      "question": "What is the combined primary capacity and backup capacity?",
+      "expected_answer": "200",
+      "expected_pages": [
+        6
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "200",
+      "actual_pages": [
+        6
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p6-e71",
+          "page": 6,
+          "kind": "ocr",
+          "text": "Primary Capacity: 160",
+          "bbox": [
+            0.08641,
+            0.35167,
+            0.47133,
+            0.37667
+          ],
+          "description": "Primary Capacity: 160"
+        },
+        {
+          "id": "p6-e70",
+          "page": 6,
+          "kind": "ocr",
+          "text": "Backup capacity: 40",
+          "bbox": [
+            0.08641,
+            0.28722,
+            0.44148,
+            0.31167
+          ],
+          "description": "Backup capacity: 40"
+        }
+      ],
+      "reason": "Primary capacity is 160 and backup capacity is 40 (from page 6). 160 + 40 = 200.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3571.05,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T23",
+      "category": "cross-page text",
+      "question": "What is the project owner and inspector?",
+      "expected_answer": "Project owner: Asha Mehta; Inspector: Ravi Shah",
+      "expected_pages": [
+        1,
+        6
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "The project owner is Asha Mehta and the inspector is Ravi Shah.",
+      "actual_pages": [
+        1,
+        6
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p1-e6",
+          "page": 1,
+          "kind": "text",
+          "text": "Project owner: Asha Mehta",
+          "bbox": [
+            0.08063,
+            0.15678,
+            0.32264,
+            0.17636
+          ],
+          "description": "Project owner: Asha Mehta"
+        },
+        {
+          "id": "p6-e69",
+          "page": 6,
+          "kind": "ocr",
+          "text": "Inspector: Ravi Shah",
+          "bbox": [
+            0.08641,
+            0.22222,
+            0.44933,
+            0.24722
+          ],
+          "description": "Inspector: Ravi Shah"
+        }
+      ],
+      "reason": "Found project owner 'Asha Mehta' on page 1 and inspector 'Ravi Shah' on page 6.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 3432.86,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T24",
+      "category": "missing evidence",
+      "question": "What is the CEO's email address?",
+      "expected_answer": null,
+      "expected_pages": [],
+      "expected_status": "insufficient",
+      "actual_answer": "The document does not provide enough reliable evidence to answer this question.",
+      "actual_pages": [],
+      "actual_status": "insufficient",
+      "evidence": [],
+      "reason": "The document contains operational details, quarterly performance, shipments, and maintenance information, but mentions nothing about a CEO or an email address.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 4021.49,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T25",
+      "category": "ambiguous question",
+      "question": "What is the difference in revenue?",
+      "expected_answer": null,
+      "expected_pages": [],
+      "expected_status": "insufficient",
+      "actual_answer": "Since the question does not specify which quarters to compare, the revenue differences between each pair of quarters are as follows: Q1 to Q2 is 6 INR lakhs (18 - 12), Q1 to Q3 is 8 INR lakhs (20 - 12), Q1 to Q4 is 12 INR lakhs (24 - 12), Q2 to Q3 is 2 INR lakhs (20 - 18), Q2 to Q4 is 6 INR lakhs (24 - 18), and Q3 to Q4 is 4 INR lakhs (24 - 20).",
+      "actual_pages": [
+        2,
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p2-e17",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q1 | Revenue: 12 | Expense: 8",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q1"
+            },
+            {
+              "header": "Revenue",
+              "value": "12"
+            },
+            {
+              "header": "Expense",
+              "value": "8"
+            }
+          ],
+          "description": "Quarter: Q1 | Revenue: 12 | Expense: 8"
+        },
+        {
+          "id": "p2-e12",
+          "page": 2,
+          "kind": "text",
+          "text": "Financial table (values in INR lakhs).",
+          "bbox": [
+            0.08063,
+            0.09976,
+            0.40775,
+            0.11935
+          ]
+        },
+        {
+          "id": "p2-e18",
+          "page": 2,
+          "kind": "table_row",
+          "text": "Quarter: Q2 | Revenue: 18 | Expense: 11",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q2"
+            },
+            {
+              "header": "Revenue",
+              "value": "18"
+            },
+            {
+              "header": "Expense",
+              "value": "11"
+            }
+          ],
+          "description": "Quarter: Q2 | Revenue: 18 | Expense: 11"
+        },
+        {
+          "id": "p3-e30",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q3 | Revenue: 20 | Expense: 13",
+          "bbox": [
+            0.08063,
+            0.21367,
+            0.78619,
+            0.25881
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q3"
+            },
+            {
+              "header": "Revenue",
+              "value": "20"
+            },
+            {
+              "header": "Expense",
+              "value": "13"
+            }
+          ],
+          "description": "Quarter: Q3 | Revenue: 20 | Expense: 13"
+        },
+        {
+          "id": "p3-e31",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Quarter: Q4 | Revenue: 24 | Expense: 15",
+          "bbox": [
+            0.08063,
+            0.25881,
+            0.78619,
+            0.30395
+          ],
+          "cells": [
+            {
+              "header": "Quarter",
+              "value": "Q4"
+            },
+            {
+              "header": "Revenue",
+              "value": "24"
+            },
+            {
+              "header": "Expense",
+              "value": "15"
+            }
+          ],
+          "description": "Quarter: Q4 | Revenue: 24 | Expense: 15"
+        }
+      ],
+      "reason": "Calculated the differences in revenue across all quarters since the specific comparison was ambiguous.",
+      "answer_ok": false,
+      "page_ok": false,
+      "evidence_ok": false,
+      "pass": false,
+      "latency_ms": 4005.19,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T26",
+      "category": "missing evidence",
+      "question": "What is the projected revenue next year?",
+      "expected_answer": null,
+      "expected_pages": [],
+      "expected_status": "insufficient",
+      "actual_answer": "The document does not provide enough reliable evidence to answer this question.",
+      "actual_pages": [],
+      "actual_status": "insufficient",
+      "evidence": [],
+      "reason": "The documents show current reporting year 2025 financial performance by quarters (Q1-Q4) but lack any projection or forecast for the subsequent year.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3489.85,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T27",
+      "category": "scanned text",
+      "question": "What is the equipment status?",
+      "expected_answer": "Operational",
+      "expected_pages": [
+        6
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Operational",
+      "actual_pages": [
+        6
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p6-e72",
+          "page": 6,
+          "kind": "ocr",
+          "text": "Equipment status: Operational",
+          "bbox": [
+            0.08641,
+            0.41667,
+            0.63001,
+            0.44167
+          ],
+          "description": "Equipment status: Operational"
+        }
+      ],
+      "reason": "The maintenance register on page 6 states 'Equipment status: Operational'.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3652.02,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T28",
+      "category": "merged headers",
+      "question": "What is the Output Actual for Line B?",
+      "expected_answer": "67",
+      "expected_pages": [
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "67",
+      "actual_pages": [
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p3-e34",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Line: Line B | Output Planned: 65 | Output Actual: 67",
+          "bbox": [
+            0.08063,
+            0.52963,
+            0.78619,
+            0.57477
+          ],
+          "cells": [
+            {
+              "header": "Line",
+              "value": "Line B"
+            },
+            {
+              "header": "Output Planned",
+              "value": "65"
+            },
+            {
+              "header": "Output Actual",
+              "value": "67"
+            }
+          ],
+          "description": "Line: Line B | Output Planned: 65 | Output Actual: 67"
+        }
+      ],
+      "reason": "From the Production targets table on page 3, the Output Actual for Line B is 67.",
+      "answer_ok": true,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": true,
+      "latency_ms": 3347.0,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    },
+    {
+      "id": "T29",
+      "category": "merged headers",
+      "question": "Which line has the highest Output Planned?",
+      "expected_answer": "Line B: 65",
+      "expected_pages": [
+        3
+      ],
+      "expected_status": "sufficient",
+      "actual_answer": "Line B has the highest Output Planned with 65 units (compared to Line A's 50 units).",
+      "actual_pages": [
+        3
+      ],
+      "actual_status": "sufficient",
+      "evidence": [
+        {
+          "id": "p3-e33",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Line: Line A | Output Planned: 50 | Output Actual: 46",
+          "bbox": [
+            0.08063,
+            0.48449,
+            0.78619,
+            0.52963
+          ],
+          "cells": [
+            {
+              "header": "Line",
+              "value": "Line A"
+            },
+            {
+              "header": "Output Planned",
+              "value": "50"
+            },
+            {
+              "header": "Output Actual",
+              "value": "46"
+            }
+          ],
+          "description": "Line: Line A | Output Planned: 50 | Output Actual: 46"
+        },
+        {
+          "id": "p3-e34",
+          "page": 3,
+          "kind": "table_row",
+          "text": "Line: Line B | Output Planned: 65 | Output Actual: 67",
+          "bbox": [
+            0.08063,
+            0.52963,
+            0.78619,
+            0.57477
+          ],
+          "cells": [
+            {
+              "header": "Line",
+              "value": "Line B"
+            },
+            {
+              "header": "Output Planned",
+              "value": "65"
+            },
+            {
+              "header": "Output Actual",
+              "value": "67"
+            }
+          ],
+          "description": "Line: Line B | Output Planned: 65 | Output Actual: 67"
+        }
+      ],
+      "reason": "Comparing Output Planned values in the production targets table: Line A is 50, Line B is 65. 65 > 50.",
+      "answer_ok": false,
+      "page_ok": true,
+      "evidence_ok": true,
+      "pass": false,
+      "latency_ms": 3687.25,
+      "estimated_cost_usd": 0.0,
+      "processing_error": null
+    }
+  ]
+}
